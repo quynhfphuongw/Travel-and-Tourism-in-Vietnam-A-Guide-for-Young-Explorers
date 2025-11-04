@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Vietnam Explorer</title>
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <script defer src="js/contact.js"></script>
+    <script defer src="js/header.js"></script>
+  </head>
+  <body>
+    <!-- HEADER / NAV -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <a href="index.html" class="logo">Vietnam Explorer</a>
+        </div>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="blog.html" class="nav-link">Blog</a></li>
+            <li><a href="news.html" class="nav-link">News</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="actions">
+          <label for="languageSwitcher" class="sr-only">Choose language</label>
+          <select id="languageSwitcher" aria-label="Language selector">
+            <option value="en">🇬🇧 English</option>
+            <option value="vi">🇻🇳 Tiếng Việt</option>
+          </select>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button
+          class="mobile-menu-toggle"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav class="mobile-menu" aria-label="Mobile navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="news.html" class="nav-link">News</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="hero-banner">
+      <img
+        src="https://cms.junglebosstours.com/assets/3824ebda-9063-4a1f-a296-8b47926272df?format=webp"
+        alt="Contact"
+      />
+      <div class="overlay">
+        <h1 class="en">Contact Us</h1>
+        <h1 class="vi">Liên hệ với chúng tôi</h1>
+      </div>
+    </section>
+
+    <div class="contact-intro">
+      <h2 class="en">Connect with Vietnam Explorer</h2>
+      <h2 class="vi">Liên hệ với Vietnam Explorer</h2>
+      <p class="en">
+        You want to get information about Jungle Boss tours.<br />Don't hesitate
+        provide your details by filling out the form below.
+      </p>
+      <p class="vi">
+        Bạn muốn nhận thông tin về các chuyến tham quan Jungle Boss.<br />Đừng
+        ngần ngại để lại thông tin của bạn bằng cách điền vào mẫu dưới đây.
+      </p>
+    </div>
+
+    <div class="form-container">
+      <form class="en">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name *</label>
+            <input type="text" placeholder="Enter First Name" required />
+          </div>
+          <div class="form-group">
+            <label>Last Name *</label>
+            <input type="text" placeholder="Enter Last Name" required />
+          </div>
+        </div>
+
+        <div class="form-group full-width">
+          <label>Email *</label>
+          <input type="email" placeholder="Enter Email" required />
+        </div>
+
+        <div class="form-group full-width">
+          <label>Mobile Phone *</label>
+          <div class="phone-row">
+            <select class="country-code" required aria-label="Country Code">
+              <option value="">Select</option>
+              <option value="+84">+84 (Vietnam)</option>
+              <option value="+1">+1 (USA)</option>
+              <!-- Add more country codes as needed -->
+            </select>
+            <input
+              type="tel"
+              class="phone-number"
+              placeholder="Enter Mobile Phone"
+              required
+              aria-label="Phone Number"
+            />
+          </div>
+        </div>
+
+        <div class="form-group full-width">
+          <label>Message</label>
+          <textarea
+            placeholder="Enter your requires or any information about our tours."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Request</button>
+      </form>
+
+      <form class="vi">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Tên *</label>
+            <input type="text" placeholder="Nhập Tên của bạn" required />
+          </div>
+          <div class="form-group">
+            <label>Họ *</label>
+            <input type="text" placeholder="Nhập Họ của bạn" required />
+          </div>
+        </div>
+
+        <div class="form-group full-width">
+          <label>Email *</label>
+          <input type="email" placeholder="Nhập Email của bạn" required />
+        </div>
+
+        <div class="form-group full-width">
+          <label>Số điện thoại di động *</label>
+          <div class="phone-row">
+            <select class="country-code" required aria-label="Mã Quốc Gia">
+              <option value="">Lựa chọn</option>
+              <option value="+84">+84 (Việt Nam)</option>
+              <option value="+44">+44 (Anh Quốc)</option>
+              <!-- Add more country codes as needed -->
+            </select>
+            <input
+              type="tel"
+              class="phone-number"
+              placeholder="Nhập Số điện thoại của bạn"
+              required
+              aria-label="Số Điện Thoại"
+            />
+          </div>
+        </div>
+
+        <div class="form-group full-width">
+          <label>Tin nhắn</label>
+          <textarea
+            placeholder="Để lại yêu cầu hoặc bất kỳ thông tin nào cần tư vấn về các chuyến tham quan của chúng tôi"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Gửi yêu cầu</button>
+      </form>
+    </div>
+
+    <section class="support-section" id="support-section">
+      <!-- Visit Office -->
+      <div class="support-card" id="visit-office">
+        <h3
+          class="title"
+          data-en="VISIT OUR OFFICE"
+          data-vi="ĐẾN THĂM VĂN PHÒNG"
+        >
+          VISIT OUR OFFICE
+        </h3>
+        <p
+          class="desc"
+          data-en="Come to see downtown and meet our team"
+          data-vi="Hãy đến gặp đội ngũ của chúng tôi tại trung tâm"
+        >
+          Come to see downtown and meet our team
+        </p>
+        <p class="info" data-en="Hanoi, Vietnam" data-vi="Hà Nội, Việt Nam">
+          Hanoi, Vietnam
+        </p>
+      </div>
+
+      <!-- Ask for Support -->
+      <div class="support-card" id="ask-support">
+        <h3 class="title" data-en="ASK FOR SUPPORT" data-vi="YÊU CẦU HỖ TRỢ">
+          ASK FOR SUPPORT
+        </h3>
+        <p
+          class="desc"
+          data-en="Have a question? Send us an email"
+          data-vi="Bạn có câu hỏi? Hãy gửi email cho chúng tôi"
+        >
+          Have a question? Send us an email
+        </p>
+        <p
+          class="info"
+          data-en="contact@vietnamexplorer.com"
+          data-vi="contact@vietnamexplorer.com"
+        >
+          contact@vietnamexplorer.com
+        </p>
+      </div>
+
+      <!-- Call Us Today -->
+      <div class="support-card" id="call-us">
+        <h3
+          class="title"
+          data-en="CALL US TODAY"
+          data-vi="GỌI NGAY CHO CHÚNG TÔI"
+        >
+          CALL US TODAY
+        </h3>
+        <p
+          class="desc"
+          data-en="Give us a call for quick question"
+          data-vi="Gọi cho chúng tôi để được giải đáp nhanh"
+        >
+          Give us a call for quick question
+        </p>
+        <p class="info" data-en="(+84) 123 456 789" data-vi="(+84) 123 456 789">
+          (+84) 123 456 789
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <!-- About Us -->
+        <div class="footer-about">
+          <h3 class="en">About Vietnam Explorer</h3>
+          <h3 class="vi">Về Vietnam Explorer</h3>
+          <p class="en">
+            We specialize in providing unique adventure experiences in Vietnam's
+            most spectacular locations, focusing on safety, sustainability, and
+            unforgettable memories.
+          </p>
+          <p class="vi">
+            Chúng tôi chuyên cung cấp những trải nghiệm phiêu lưu độc đáo tại
+            những địa điểm ngoạn mục nhất Việt Nam, chú trọng vào an toàn, bền
+            vững và những kỷ niệm khó quên.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h3 class="en">Quick Links</h3>
+          <h3 class="vi">Liên Kết Nhanh</h3>
+          <ul>
+            <li>
+              <a href="about.html" class="en">About Us</a
+              ><a href="about.html" class="vi">Về Chúng Tôi</a>
+            </li>
+            <li>
+              <a href="index.html" class="en">Our Tours</a
+              ><a href="index.html" class="vi">Tour Du Lịch</a>
+            </li>
+            <li>
+              <a href="blog.html" class="en">Blog</a
+              ><a href="blog.html" class="vi">Blog</a>
+            </li>
+            <li>
+              <a href="contact.html" class="en">Contact</a
+              ><a href="contact.html" class="vi">Liên Hệ</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h3 class="en">Contact Us</h3>
+          <h3 class="vi">Thông Tin Liên Hệ</h3>
+          <p>
+            <i class="fas fa-map-marker-alt"></i>
+            <span class="en">Hanoi, Vietnam</span
+            ><span class="vi">Hà Nội, Việt Nam</span>
+          </p>
+          <p><i class="fas fa-phone"></i> (+84) 123 456 789</p>
+          <p><i class="fas fa-envelope"></i> contact@vietnamexplorer.com</p>
+        </div>
+
+        <!-- Social Links -->
+        <div class="footer-social-section">
+          <h3 class="en">Follow Us</h3>
+          <h3 class="vi">Theo Dõi Chúng Tôi</h3>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/quynhphuongw" aria-label="Facebook"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="https://www.instagram.com/_quynhf.phuongw/" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://www.youtube.com/@quynhfphuongw" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.linkedin.com/in/ph%C6%B0%C6%A1ng-tr%C6%B0%C6%A1ng-72ba97354/" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>
+          © 2025 Vietnam Explorer. <span class="en">All rights reserved.</span
+          ><span class="vi">Bảo lưu mọi quyền.</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

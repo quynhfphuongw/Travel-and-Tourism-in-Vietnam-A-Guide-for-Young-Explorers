@@ -1,0 +1,387 @@
+/* ===== TOUR PAGE ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Be Vietnam Pro", sans-serif;
+  color: #222;
+  background: #fff;
+  line-height: 1.6;
+}
+
+section {
+  padding: 60px 0;
+}
+h2 {
+  text-align: center;
+  color: #007a3d;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.container {
+  width: min(1200px, 94%);
+  margin: 0 auto;
+}
+
+/* HEADER */
+.site-header {
+  background: #007a3d;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 0;
+}
+.logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+  text-decoration: none;
+  color: #fff;
+}
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  gap: 18px;
+}
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+.main-nav a:hover,
+.main-nav a.active {
+  color: #dff7e6;
+}
+.actions {
+  margin-left: auto;
+}
+#languageSwitcher {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  background: #fff;
+  color: #007a3d;
+  font-weight: 600;
+}
+
+/* HERO */
+.hero-banner {
+  position: relative;
+  overflow: hidden;
+}
+.hero-banner img {
+  width: 100%;
+  height: 40vh;
+  object-fit: cover;
+  display: block;
+}
+.hero-banner .overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.5rem;
+  color: #fff;
+}
+.hero-banner h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+}
+
+/* introduce section */
+.introduce h2 {
+  text-align: center;
+  color: #007a3d;
+  font-size: 1.6rem;
+  margin-bottom: 30px;
+}
+.introduce-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+/* Footer */
+.site-footer {
+  background: #007a3d;
+  color: #fff;
+  padding: 22px 0;
+  text-align: center;
+}
+
+/* Quick Facts */
+.quick-facts {
+  background: #f8f9fa;
+}
+.fact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  text-align: center;
+}
+.fact-item {
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.fact-item i {
+  font-size: 2.5rem;
+  color: #007a3d;
+  margin-bottom: 16px;
+}
+.fact-item h3 {
+  color: #007a3d;
+  margin-bottom: 8px;
+}
+
+/* Highlights */
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+.highlight-item {
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.highlight-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+.highlight-item h3 {
+  color: #007a3d;
+  margin-bottom: 12px;
+}
+
+/* Itinerary */
+.itinerary {
+  background: #f8f9fa;
+}
+.timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: #007a3d;
+}
+.timeline-item {
+  margin-bottom: 30px;
+  padding-left: 100px;
+  position: relative;
+}
+.timeline-item .time {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 80px;
+  text-align: right;
+  font-weight: 600;
+  color: #007a3d;
+}
+.timeline-item .content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.timeline-item h3 {
+  color: #007a3d;
+  margin-bottom: 8px;
+}
+
+/* Inclusions */
+.inclusion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+.included,
+.not-included {
+  padding: 30px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.inclusion-grid h3 {
+  color: #007a3d;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.inclusion-grid ul {
+  list-style: none;
+}
+.inclusion-grid li {
+  margin-bottom: 12px;
+  padding-left: 24px;
+  position: relative;
+}
+.inclusion-grid li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #007a3d;
+}
+.not-included li::before {
+  content: "✕";
+  color: #dc3545;
+}
+
+/* Important Notes */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+.note {
+  text-align: center;
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.note i {
+  font-size: 2.5rem;
+  color: #007a3d;
+  margin-bottom: 16px;
+}
+.note h3 {
+  color: #007a3d;
+  margin-bottom: 12px;
+}
+
+/* Gallery */
+.gallery {
+  background: #f8f9fa;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.gallery-grid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Booking Form */
+.booking {
+  background: #fff;
+}
+.booking-form {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 12px;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.form-group {
+  margin-bottom: 20px;
+}
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: inherit;
+}
+.form-actions {
+  text-align: center;
+  margin-top: 30px;
+}
+.btn-book {
+  background: #007a3d;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.btn-book:hover {
+  background: #006633;
+}
+
+/* Language visibility */
+.en {
+  display: block;
+}
+.vi {
+  display: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  section {
+    padding: 40px 0;
+  }
+
+  .timeline::before {
+    left: 30px;
+  }
+  .timeline-item {
+    padding-left: 60px;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Accessibility helpers */
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

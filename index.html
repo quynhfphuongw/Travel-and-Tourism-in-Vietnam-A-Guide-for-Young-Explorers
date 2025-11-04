@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Vietnam Explorer | Discover Vietnam</title>
+
+    <!-- Google Font (Be Vietnam Pro) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+
+    <!-- Home CSS -->
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+
+    <!-- Home JS (defer so DOM is ready) -->
+    <script src="js/home.js" defer></script>
+    <script src="js/header.js" defer></script>
+  </head>
+  <body>
+    <!-- HEADER / NAV -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <a href="index.html" class="logo">Vietnam Explorer</a>
+        </div>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="blog.html" class="nav-link">Blog</a></li>
+            <li><a href="news.html" class="nav-link">News</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="actions">
+          <label for="languageSwitcher" class="sr-only">Choose language</label>
+          <select id="languageSwitcher" aria-label="Language selector">
+            <option value="en">🇬🇧 English</option>
+            <option value="vi">🇻🇳 Tiếng Việt</option>
+          </select>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button
+          class="mobile-menu-toggle"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav class="mobile-menu" aria-label="Mobile navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="news.html" class="nav-link">News</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- SLIDESHOW / HERO -->
+    <section class="hero-slideshow" aria-roledescription="carousel">
+      <div class="slide fade">
+        <img
+          src="https://static.vinwonders.com/production/2025/03/facts-about-Ha-Long-Bay-banner.jpg"
+          alt="Ha Long Bay"
+        />
+        <div class="slide-caption">
+          <h2 class="en">Ha Long Bay — A Natural Wonder</h2>
+          <h2 class="vi">Vịnh Hạ Long — Kỳ quan thiên nhiên</h2>
+          <p class="en">
+            Cruise among thousands of limestone islands and emerald waters.
+          </p>
+          <p class="vi">
+            Du thuyền giữa hàng ngàn đảo đá vôi và làn nước xanh ngọc.
+          </p>
+        </div>
+      </div>
+
+      <div class="slide fade">
+        <img
+          src="https://img4.thuthuatphanmem.vn/uploads/2020/12/26/anh-dep-ve-phong-nha-ke-bang_101201033.jpg"
+          alt="Phong Nha Cave - underground river"
+          style="background-size: contain"
+        />
+        <div class="slide-caption">
+          <h2 class="en">Phong Nha — Caves and Adventure</h2>
+          <h2 class="vi">Phong Nha — Phiêu lưu hang động</h2>
+          <p class="en">
+            Explore underground rivers and dramatic karst landscapes.
+          </p>
+          <p class="vi">
+            Khám phá dòng sông ngầm và cảnh quan núi đá vôi hùng vĩ.
+          </p>
+        </div>
+      </div>
+
+      <div class="slide fade">
+        <img
+          src="https://image.vietnam.travel/sites/default/files/styles/top_banner/public/2021-12/shutterstock_1506184586_resize_0.jpg?itok=eUC22DbS"
+          alt="Hoi An - lanterns at night"
+        />
+        <div class="slide-caption">
+          <h2 class="en">Hoi An — Timeless Lantern Streets</h2>
+          <h2 class="vi">Hội An — Phố đèn lồng cổ kính</h2>
+          <p class="en">
+            Wander lantern-lit streets, try local cuisine and crafts.
+          </p>
+          <p class="vi">
+            Dạo phố đèn lồng, thưởng thức ẩm thực và làng nghề truyền thống.
+          </p>
+        </div>
+      </div>
+
+      <div class="slide fade">
+        <img
+          src="https://img.vietcetera.com/wp-content/uploads/2018/06/SSD-Featured-Image.jpg"
+          alt="Son Doong Cave - epic cavern"
+        />
+        <div class="slide-caption">
+          <h2 class="en">Son Doong — World's Largest Cave</h2>
+          <h2 class="vi">Sơn Đoòng — Hanglớn nhất thế giới</h2>
+          <p class="en">
+            A once-in-a-lifetime expedition into the planet's most enormous
+            cave.
+          </p>
+          <p class="vi">
+            Hành trình một lần trong đời vào hang động khổng lồ bậc nhất.
+          </p>
+        </div>
+      </div>
+
+      <div class="slideshow-controls">
+        <button id="prevSlide" aria-label="Previous slide">&lt;</button>
+        <button id="nextSlide" aria-label="Next slide">&gt;</button>
+      </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main class="site-main container">
+      <section class="intro">
+        <h1 class="en">Explore Vietnam with Vietnam Explorer</h1>
+        <h1 class="vi">Khám phá Việt Nam cùng Vietnam Explorer</h1>
+
+        <p class="en">
+          We create small-group, sustainable adventures across Vietnam — caves,
+          mountains, culture and food. Join experienced guides and local
+          communities to travel responsibly.
+        </p>
+        <p class="vi">
+          Chúng tôi tổ chức các hành trình nhỏ, bền vững khắp Việt Nam — hang
+          động, núi non, văn hóa và ẩm thực. Tham gia cùng hướng dẫn viên chuyên
+          nghiệp và cộng đồng địa phương.
+        </p>
+      </section>
+	
+		<!-- QUICK LINKS -->
+	<div class="quick-links">
+        <a href="#day-tours" class="en">Day tours</a>
+        <a href="#overnight-tours" class="en">Overnight tours</a>
+
+        <a href="#day-tours" class="vi">Tour trong ngày</a>
+        <a href="#overnight-tours" class="vi">Tour qua đêm</a>
+      </div>
+
+      <section id="day-tours" class="featured-tours">
+        <h2 class="en">DAY TOURS</h2>
+        <h2 class="vi">TOUR TRONG NGÀY</h2>
+        <p class="en">Single‑day round‑trip adventure</p>
+
+        <div class="cards">
+          <article class="card">
+            <img
+              src="https://cms.junglebosstours.com/assets/d8f4f27a-d570-4fa9-8563-fab2c8df64c3?format=webp"
+              alt="Do Quyen Waterfall"
+            />
+            <div class="card-body">
+              <h4 class="en">
+                <a href="tour/DoQuyen.html">Do Quyen Waterfall Zipline...</a>
+              </h4>
+              <h4 class="vi">
+                <a href="tour/DoQuyen.html">Trải Nghiệm Zipline Thác Đỗ...</a>
+              </h4>
+              <p class="en">1 day</p>
+              <p class="vi">1 ngày</p>
+              <h3 class="en">VND 180,000/pax</h3>
+              <h3 class="vi">VND 180,000/người</h3>
+              <p class="en">
+                Become a true Explorer with the 85-meter zipline challenge,
+                soaking in the breathtaking natural scenery at Do Quyen
+                Waterfall, Bach Ma National Park!
+              </p>
+              <p class="vi">
+                Trở thành Nhà thám hiểm thực thụ với thử thách trượt zipline dài
+                85 mét và tận hưởng cảnh quan thiên nhiên tuyệt đẹp tại thác Đỗ
+                Quyên, Vườn Quốc Gia Bạch Mã!
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://cms.junglebosstours.com/assets/17413363-ccd2-4334-bf50-2ad0f6f13ce7?format=webp"
+              alt="Tra Ang Excursion"
+            />
+            <div class="card-body">
+              <h4 class="en">
+                <a href="tour/TraAng.html">Tra Ang Excursion</a>
+              </h4>
+              <h4 class="vi">
+                <a href="tour/TraAng.html">Khám Phá Trạ Ang</a>
+              </h4>
+              <p class="en">1 day</p>
+              <p class="vi">1 ngày</p>
+              <h3 class="en">VND 800,000/pax</h3>
+              <h3 class="vi">VND 800,000/người</h3>
+              <p class="en">
+                This one-day journey takes you deep into the Tra Ang Valley.
+                Swim through the mesmerizing Tra Ang Cave, enjoy a BBQ feast
+                amidst the lush rainforest, and relax by the tranquil waters of
+                the Tra Ang stream.
+              </p>
+              <p class="vi">
+                Hành trình khám phá một ngày sẽ đưa bạn đến với thung lũng Trạ
+                Ang, nơi bạn sẽ bơi 600m thám hiểm hang Trạ Ang, thưởng thức đồ
+                nướng BBQ giữa rừng và thả mình thư giãn bên con suối Trạ Ang
+                thơ mộng.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://cms.junglebosstours.com/assets/c10d0358-3fd4-4529-966d-30ce9f9f8553?format=webp"
+              alt="Phong Huong Adventure"
+            />
+            <div class="card-body">
+              <h4 class="en">
+                <a href="tour/PhongHuong.html">Phong Huong Adventure</a>
+              </h4>
+              <h4 class="vi">
+                <a href="tour/PhongHuong.html">Phong Hương Du Ký</a>
+              </h4>
+              <p class="en">1 day</p>
+              <p class="vi">1 ngày</p>
+              <h3 class="en">VND 1,350,000/pax</h3>
+              <h3 class="vi">VND 1,350,000/người</h3>
+              <p class="en">
+                A perfect choice for those seeking a unique one-day adventure in
+                western Quang Tri, combining the challenge of hiking to admire
+                the stunning Formosan Gum forest, SUP paddling, swimming in the
+                clear bl...
+              </p>
+              <p class="vi">
+                Một sự lựa chọn hoàn hảo cho những ai đang tìm kiếm trải nghiệm
+                khám phá một ngày độc đáo tại miền Tây Quảng Trị, kết hợp giữa
+                thử thách leo núi ngắm rừng phong hương tuyệt đẹp, chèo SUP, bơi
+                lội...
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="overnight-tours" class="featured-tours">
+        <h2 class="en">OVERNIGHT TOURS</h2>
+        <h2 class="vi">TOUR QUA ĐÊM</h2>
+        <p class="en">Overnight jungle camps under starlit skies</p>
+
+        <div class="cards">
+          <article class="card">
+            <img
+              src="https://cms.junglebosstours.com/assets/4337a141-ab59-40f0-884e-ae6bb2254158?format=webp"
+              alt="Ma Da Valley"
+            />
+            <div class="card-body">
+              <h4 class="en">
+                <a href="tour 2/MaDa.html">Ma Da Valley Jungle Camping...</a>
+              </h4>
+              <h4 class="vi">
+                <a href="tour 2/MaDa.html">Cắm Trại Thung Lũng Ma Đa...</a>
+              </h4>
+              <p class="en">2 days 1 night</p>
+              <p class="vi">2 ngày 1 đêm</p>
+              <h3 class="en">VND 4,500,000/pax</h3>
+              <h3 class="vi">VND 4,500,000/người</h3>
+              <p class="en">
+                Enjoy an exclusive 2-day, 1-night camping trip from Jungle Boss
+                Tours, where you will explore the majestic Elephant cave, swim
+                and camp overnight by the jade green Ma Da lake, swim to explore
+                Tra Ang cave...
+              </p>
+              <p class="vi">
+                Tận hưởng chuyến cắm trại 02 ngày 01 đêm độc đáo từ Jungle Boss
+                Tours, khám phá hang Voi hùng vĩ, bơi lội và cắm trại qua đêm
+                bên hồ Ma Đa xanh ngọc bích, bơi khám phá hang Trạ Ang và đi bộ,
+                bơi dọc theo sông Trạ...
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://cms.junglebosstours.com/assets/ff53d696-032c-4dfb-bffd-0ca10c71375d?format=webp"
+              alt="Pygmy"
+            />
+            <div class="card-body">
+              <h4 class="en">
+                <a href="tour 2/Pygmy.html">Hang Pygmy Exploration</a>
+              </h4>
+              <h4 class="vi">
+                <a href="tour 2/Pygmy.html">Khám Phá Hang Pygmy</a>
+              </h4>
+              <p class="en">2 days 1 night</p>
+              <p class="vi">2 ngày 1 đêm</p>
+              <h3 class="en">VND 7,900,000/pax</h3>
+              <h3 class="vi">VND 7,900,000/người</h3>
+              <p class="en">
+                Enjoy a 2-day, 1-night Phong Nha - Ke Bang experience with the
+                Hang Pygmy Exploration tour. You will have the opportunity to
+                witness the unique beauty of Hang Over cave, and explore and
+                camp overnight...
+              </p>
+              <p class="vi">
+                Tận hưởng trải nghiệm 02 ngày 01 đêm tại Phong Nha - Kẻ Bàng với
+                tour Khám Phá Hang Pygmy, bạn sẽ có cơ hội chiêm ngưỡng những vẻ
+                đẹp độc đáo của hang Over, khám phá và cắm trại qua đêm trong
+                hang Pygmy...
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="https://cms.junglebosstours.com/assets/27e6911a-154c-4a91-80ec-bde02caacf28?format=webp"
+              alt="Phi Lieng"
+            />
+            <div class="card-body">
+              <h4 class="en">
+                <a href="tour 2/PhiLieng.html">Phi Lieng Exploration</a>
+              </h4>
+              <h4 class="vi">
+                <a href="tour 2/PhiLieng.html">Khám Phá Phi Liêng</a>
+              </h4>
+              <p class="en">2 days 1 night</p>
+              <p class="vi">2 ngày 1 đêm</p>
+              <h3 class="en">VND 8,500,000/pax</h3>
+              <h3 class="vi">VND 8,500,000/người</h3>
+              <p class="en">
+                This 02 days 01 night journey takes you on an exploration of the
+                natural beauty of Lam Dong, where you can enjoy thrilling
+                adventure activities at Datanla – Da Lat, and take on the
+                challenge of a 115-meter rappel...
+              </p>
+              <p class="vi">
+                Hành trình hai ngày một đêm đưa bạn khám phá vẻ đẹp của thiên
+                nhiên Lâm Đồng, trải nghiệm các trò chơi mạo hiểm tại Datanla -
+                Đà Lạt, tham gia thử thách đu dây chinh phục thác Phi Liêng hùng
+                vĩ với độ cao 115m...
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <!-- About Us -->
+        <div class="footer-about">
+          <h3 class="en">About Vietnam Explorer</h3>
+          <h3 class="vi">Về Vietnam Explorer</h3>
+          <p class="en">
+            We specialize in providing unique adventure experiences in Vietnam's
+            most spectacular locations, focusing on safety, sustainability, and
+            unforgettable memories.
+          </p>
+          <p class="vi">
+            Chúng tôi chuyên cung cấp những trải nghiệm phiêu lưu độc đáo tại
+            những địa điểm ngoạn mục nhất Việt Nam, chú trọng vào an toàn, bền
+            vững và những kỷ niệm khó quên.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h3 class="en">Quick Links</h3>
+          <h3 class="vi">Liên Kết Nhanh</h3>
+          <ul>
+            <li>
+              <a href="about.html" class="en">About Us</a
+              ><a href="about.html" class="vi">Về Chúng Tôi</a>
+            </li>
+            <li>
+              <a href="index.html" class="en">Our Tours</a
+              ><a href="index.html" class="vi">Tour Du Lịch</a>
+            </li>
+            <li>
+              <a href="blog.html" class="en">Blog</a
+              ><a href="blog.html" class="vi">Blog</a>
+            </li>
+            <li>
+              <a href="contact.html" class="en">Contact</a
+              ><a href="contact.html" class="vi">Liên Hệ</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h3 class="en">Contact Us</h3>
+          <h3 class="vi">Thông Tin Liên Hệ</h3>
+          <p>
+            <i class="fas fa-map-marker-alt"></i>
+            <span class="en">Hanoi, Vietnam</span
+            ><span class="vi">Hà Nội, Việt Nam</span>
+          </p>
+          <p><i class="fas fa-phone"></i> (+84) 123 456 789</p>
+          <p><i class="fas fa-envelope"></i> contact@vietnamexplorer.com</p>
+        </div>
+
+        <!-- Social Links -->
+        <div class="footer-social-section">
+          <h3 class="en">Follow Us</h3>
+          <h3 class="vi">Theo Dõi Chúng Tôi</h3>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/quynhphuongw" aria-label="Facebook"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="https://www.instagram.com/_quynhf.phuongw/" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://www.youtube.com/@quynhfphuongw" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.linkedin.com/in/ph%C6%B0%C6%A1ng-tr%C6%B0%C6%A1ng-72ba97354/" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>
+          © 2025 Vietnam Explorer. <span class="en">All rights reserved.</span>
+          <span class="vi">Bảo lưu mọi quyền.</span>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

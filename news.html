@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News - Vietnam Explorer</title>
+    <link rel="stylesheet" href="css/news.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <script defer src="js/news.js"></script>
+    <script defer src="js/header.js"></script>
+  </head>
+  <body>
+    <!-- HEADER / NAV -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <a href="index.html" class="logo">Vietnam Explorer</a>
+        </div>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="blog.html" class="nav-link">Blog</a></li>
+            <li><a href="news.html" class="nav-link">News</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="actions">
+          <label for="languageSwitcher" class="sr-only">Choose language</label>
+          <select id="languageSwitcher" aria-label="Language selector">
+            <option value="en">🇬🇧 English</option>
+            <option value="vi">🇻🇳 Tiếng Việt</option>
+          </select>
+        </div>
+
+        <!-- Mobile menu button -->
+        <button
+          class="mobile-menu-toggle"
+          aria-label="Toggle mobile menu"
+          aria-expanded="false"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav class="mobile-menu" aria-label="Mobile navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="news.html" class="nav-link">News</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="hero-banner">
+      <img
+        src="https://junglebosstours.com/images/about/banner.webp"
+        alt="About Vietnam Explorer"
+      />
+      <div class="overlay">
+        <h1 class="en">Updated news</h1>
+        <h1 class="vi">Tin tức mới nhất</h1>
+      </div>
+    </section>
+
+    <!-- NEWS SECTION-->
+    <div class="container">
+      <!-- Left Column -->
+      <div class="left-column">
+        <!-- First Article -->
+        <article class="article-card">
+          <img
+            src="https://media-cdn-v2.laodong.vn/storage/newsportal/2025/10/4/1585880/Rsz_Img_8660.jpg?w=800&h=496&crop=auto&scale=both"
+            alt=""
+          />
+          <h3 class="en">
+            <a href="update/MocChau.html"
+              >Moc Chau submerged in floodwaters, tourists postpone tours due to
+              storms</a
+            >
+          </h3>
+          <h3 class="vi">
+            <a href="update/MocChau.html"
+              >Mộc Châu chìm trong nước lũ, khách du lịch hoãn tour vì mưa
+              bão</a
+            >
+          </h3>
+        </article>
+
+        <!-- Second Article -->
+        <article class="article-card">
+          <img
+            src="https://media-cdn-v2.laodong.vn/storage/newsportal/2025/10/7/1587498/Thuy-Dien-Lao-Cai.jpg"
+            alt=""
+          />
+          <h3 class="en">
+            <a href="update/LaoCai.html"
+              >Lao Cai stops organizing Muong Lo Cultural and Tourism Festival
+              due to floods</a
+            >
+          </h3>
+          <h3 class="vi">
+            <a href="update/LaoCai.html"
+              >Lào Cai dừng tổ chức Lễ hội Văn hoá, Du lịch Mường Lò do mưa
+              lũ</a
+            >
+          </h3>
+        </article>
+      </div>
+
+      <!-- Center Column -->
+      <div class="center-column">
+        <article class="main-article">
+          <img
+            src="https://media-cdn-v2.laodong.vn/storage/newsportal/2025/10/8/1587917/Nui-Lua.jpg"
+            alt=""
+          />
+          <h2 class="en">
+            <a href="update/GiaLai.html"
+              >Western tourists wade through mud, rubbing hands with Vietnamese
+              people to clean up after storms and floods</a
+            >
+          </h2>
+          <h2 class="vi">
+            <a href="update/GiaLai.html"
+              >Khách Tây lội bùn, xắn tay cùng người Việt dọn dẹp sau bão lũ</a
+            >
+          </h2>
+          <p class="en">
+            Gia Lai - The entrance exam aims to find the best idea for the Hoan
+            Kiem Lake - Chu Dang Ya tourist area, aiming for long-term
+            preservation in the future...
+          </p>
+          <p class="vi">
+            Gia Lai - Việc thi tuyển nhằm tìm ra ý tưởng tốt nhất cho khu du
+            lịch Biển Hồ - Chư Đang Ya, hướng đến bảo tồn lâu dài trong tương
+            lai...
+          </p>
+        </article>
+      </div>
+
+      <!-- Right Column -->
+      <div class="right-column">
+        <!-- News Item 1 -->
+        <article class="news-item">
+          <img
+            src="https://media-cdn-v2.laodong.vn/storage/newsportal/2025/10/7/1587504/Rsz_276002928_115966.jpg"
+            alt=""
+          />
+          <h4 class="en">
+            <a href="update/DaNang.html"
+              >Powerfully opening the potential to attract Chinese tourists by
+              sea to Da Nang</a
+            >
+          </h4>
+          <h4 class="vi">
+            <a href="update/DaNang.html"
+              >Rộng mở tiềm năng thu hút khách Trung Quốc bằng đường biển đến Đà
+              Nẵng</a
+            >
+          </h4>
+        </article>
+
+        <!-- News Item 2 -->
+        <article class="news-item">
+          <img
+            src="https://media-cdn-v2.laodong.vn/storage/newsportal/2025/10/4/1585909/Cu-Lao-1.jpeg"
+            alt=""
+          />
+          <h4 class="en">
+            <a href="update/CuLaoCham.html"
+              >Cu Lao Cham - a gem in the middle of the blue sea</a
+            >
+          </h4>
+          <h4 class="vi">
+            <a href="update/CuLaoCham.html"
+              >Cù Lao Chàm - hòn ngọc giữa biển xanh</a
+            >
+          </h4>
+        </article>
+
+        <!-- News Item 3 -->
+        <article class="news-item">
+          <img
+            src="https://media-cdn-v2.laodong.vn/storage/newsportal/2025/10/7/1587549/Hoi-Cho-Lang-Nghe-VN.jpg"
+            alt=""
+          />
+          <h4 class="en">
+            <a href="update/Craft.html"
+              >More than 100 booths participate in the 21st Vietnam Craft
+              Village Fair</a
+            >
+          </h4>
+          <h4 class="vi">
+            <a href="update/Craft.html"
+              >Hơn 100 gian hàng tham gia Hội chợ Làng nghề Việt Nam lần thứ
+              21</a
+            >
+          </h4>
+        </article>
+
+        <!-- News Item 4 -->
+        <article class="news-item">
+          <img
+            src="https://media-cdn-v2.laodong.vn/storage/newsportal/2025/10/9/1588800/Capella-Hanoi-2.jpg?w=300&h=186&crop=auto&scale=both"
+            alt=""
+          />
+          <h4 class="en">
+            <a href="update/MichelinKey.html"
+              >Vietnam has a Michelin Key 3-star hotel for the first time</a
+            >
+          </h4>
+          <h4 class="vi">
+            <a href="update/MichelinKey.html"
+              >Việt Nam lần đầu có khách sạn đạt 3 sao Michelin Key</a
+            >
+          </h4>
+        </article>
+
+        <!-- News Item 5 -->
+        <article class="news-item">
+          <img
+            src="https://media-cdn-v2.laodong.vn/storage/newsportal/2025/10/8/1588018/Sun-Phu-Quoc-Airways.jpg?w=300&h=186&crop=auto&scale=both"
+            alt=""
+          />
+          <h4 class="en">
+            <a href="update/PhuQuoc.html"
+              >Sun PhuQuoc Airways opens ticket sales from October 15, with
+              tickets to Sun World and WOW Pass worth up to 1 million VND</a
+            >
+          </h4>
+          <h4 class="vi">
+            <a href="update/PhuQuoc.html"
+              >Sun PhuQuoc Airways mở bán vé từ 15.10, tặng kèm vé chơi Sun
+              World và WOW Pass trị giá đến 1 triệu đồng</a
+            >
+          </h4>
+        </article>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-content">
+        <!-- About Us -->
+        <div class="footer-about">
+          <h3 class="en">About Vietnam Explorer</h3>
+          <h3 class="vi">Về Vietnam Explorer</h3>
+          <p class="en">
+            We specialize in providing unique adventure experiences in Vietnam's
+            most spectacular locations, focusing on safety, sustainability, and
+            unforgettable memories.
+          </p>
+          <p class="vi">
+            Chúng tôi chuyên cung cấp những trải nghiệm phiêu lưu độc đáo tại
+            những địa điểm ngoạn mục nhất Việt Nam, chú trọng vào an toàn, bền
+            vững và những kỷ niệm khó quên.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h3 class="en">Quick Links</h3>
+          <h3 class="vi">Liên Kết Nhanh</h3>
+          <ul>
+            <li>
+              <a href="about.html" class="en">About Us</a
+              ><a href="about.html" class="vi">Về Chúng Tôi</a>
+            </li>
+            <li>
+              <a href="index.html" class="en">Our Tours</a
+              ><a href="index.html" class="vi">Tour Du Lịch</a>
+            </li>
+            <li>
+              <a href="blog.html" class="en">Blog</a
+              ><a href="blog.html" class="vi">Blog</a>
+            </li>
+            <li>
+              <a href="contact.html" class="en">Contact</a
+              ><a href="contact.html" class="vi">Liên Hệ</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="footer-contact">
+          <h3 class="en">Contact Us</h3>
+          <h3 class="vi">Thông Tin Liên Hệ</h3>
+          <p>
+            <i class="fas fa-map-marker-alt"></i>
+            <span class="en">Hanoi, Vietnam</span
+            ><span class="vi">Hà Nội, Việt Nam</span>
+          </p>
+          <p><i class="fas fa-phone"></i> (+84) 123 456 789</p>
+          <p><i class="fas fa-envelope"></i> contact@vietnamexplorer.com</p>
+        </div>
+
+        <!-- Social Links -->
+        <div class="footer-social-section">
+          <h3 class="en">Follow Us</h3>
+          <h3 class="vi">Theo Dõi Chúng Tôi</h3>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/quynhphuongw" aria-label="Facebook"
+              ><i class="fab fa-facebook"></i
+            ></a>
+            <a href="https://www.instagram.com/_quynhf.phuongw/" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="https://www.youtube.com/@quynhfphuongw" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.linkedin.com/in/ph%C6%B0%C6%A1ng-tr%C6%B0%C6%A1ng-72ba97354/" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>
+          © 2025 Vietnam Explorer. <span class="en">All rights reserved.</span>
+          <span class="vi">Bảo lưu mọi quyền.</span>
+        </p>
+      </div>
+      </div>
+    </footer>
+  </body>
+</html>
